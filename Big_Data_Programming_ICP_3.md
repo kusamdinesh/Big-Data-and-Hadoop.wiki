@@ -16,11 +16,11 @@ we get the input from mapper function and it is converted into output (key,value
 
 ![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP3/Documentation/Reducer.png)
 
-### main function
+### Main function
 
 ![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP3/Documentation/Main%20Function.png)
 
-### execution
+### Execution
 hadoop jar files are imported into this java package. After writing the MatrixMultiplex.java have the Mapper, Reducer and Main class. The package in then exported to a java jar file which is used for execution. "hadoop jar MatrixMultiplex.jar MatrixMultiplex input/matrix.txt MatrixOP1" command is used to run the mapreduce function
 
 
