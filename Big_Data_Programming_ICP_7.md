@@ -28,3 +28,8 @@ Task 5.Display employees’ names, salary and manager values of those employees 
 
 ### Queries:
 
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7/Documentation/Bnus_table.png)
+
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7/Documentation/Query1.png)
+
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7/Documentation/Query2%2C3%2C4.png)
