@@ -2,8 +2,12 @@
 
 Apache Cassandra is a free and open-source, distributed, wide column store, NoSQL database management system designed to handle large amounts of data across many commodity servers, providing high availability with no single point of failure.
 
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7/Documentation/Keyspaces.png)
+
 ### Task1: 
 Creating a KEYSPACE and creating a table emp in the KEYSPACE named as a test and retrieving id, name,jobtitle, and hiredate of an employee from the emp table.
+
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7/Documentation/Keyspaces.png)
 
 ![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7/Documentation/Task1.png)
 
