@@ -8,11 +8,17 @@
 
 **Input file:**
 
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP1_Module2/Documentation/task1_input.png)
+
 **Python Code**
+
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP1_Module2/Documentation/task1_code.png)
 
 Here we are taking a text file as input and performing transformations and actions on the data input using MapReduce.
 
 **Output:**
+
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP1_Module2/Documentation/task1_output.png)
 
 **Task2:** Implementing a Secondary Sorting algorithm using Apache Spark
 
@@ -20,7 +26,12 @@ Here we are taking a text file as input, which contains the comma-separated time
 
 **Input file:**
 
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP1_Module2/Documentation/task2_input.png)
+
 **Python Code**
+
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP1_Module2/Documentation/task2_code.png)
 
 **Output:**
 
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP1_Module2/Documentation/task2_output.png)
