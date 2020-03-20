@@ -8,6 +8,8 @@
 
 **Input file:**
 
+**Python Code**
+
 Here we are taking a text file as input and performing transformations and actions on the data input using MapReduce.
 
 **Output:**
@@ -17,6 +19,8 @@ Here we are taking a text file as input and performing transformations and actio
 Here we are taking a text file as input, which contains the comma-separated time series values, where we are splitting the data by lines and applying flatMap and performing transformations and actions on the data input using MapReduce.
 
 **Input file:**
+
+**Python Code**
 
 **Output:**
 
