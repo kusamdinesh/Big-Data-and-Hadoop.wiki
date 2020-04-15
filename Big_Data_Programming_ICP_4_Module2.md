@@ -1,6 +1,6 @@
 # Spark Streaming
 
-Aim :
+### Aim :
 * Spark Streaming using Log File Generator.
 * Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
 * Spark Streaming for Character Frequency using TCP Socket.
