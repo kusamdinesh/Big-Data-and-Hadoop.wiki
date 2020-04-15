@@ -44,3 +44,13 @@ Spark SQL is a relational query engine built on top of Spark Core. Spark SQL use
 
 ### Output:
 
+## Bonus : 
+
+### Procedure : 
+
+Write a parseLine method to split the comma-delimited row and create a Data frame. We use the user defined fucntion 'parseLine' in order to split the comma-delimited row and then create a dataframe.
+
+### Input :
+
+### Output :
+
