@@ -135,11 +135,11 @@ The graphs that are generated for both the vertices and the edges are to be stor
 
 ### Input :
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/raw/master/ICP5/Documentation/save.PNG?raw=true)
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP5_Module2/Documentation/save.png)
 
 ### Output :
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/raw/master/ICP5/Documentation/save-output2.PNG?raw=true)
+![](https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP5_Module2/Documentation/save-output2.png)
 
 ### References :
 
