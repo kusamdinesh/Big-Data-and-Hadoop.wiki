@@ -77,6 +77,10 @@ Random forests or random decision forests are an ensemble learning method for cl
 
 ### Output: 
 
+![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/raw/master/ICP7/Documentation/rf-output1.PNG?raw=true)
+
+![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/raw/master/ICP7/Documentation/rf-output2.PNG?raw=true)
+
 ### 2.Clustering:
 
 DataSet: https://github.com/kusamdinesh/Big-Data-and-Hadoop/blob/master/ICP7_Module2/Source%20Code/ICP7/datasets/dataset_diabetes/diabetic_data.csv
